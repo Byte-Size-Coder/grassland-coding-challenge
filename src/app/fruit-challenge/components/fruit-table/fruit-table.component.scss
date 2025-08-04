@@ -13,3 +13,24 @@
 .table-input {
   min-width: 300px;
 }
+
+.mat-mdc-row:nth-child(even) {
+  background-color: #FAFAFA;
+}
+
+.mat-mdc-row:nth-child(odd) {
+  background-color: #FFFFFF;
+}
+
+.row-right-align {
+  text-align: right;
+}
+
+.bold-text {
+  font-weight: bold;
+}
+
+.highlight-row {
+  background-color: #31BF5D !important;
+}
+
