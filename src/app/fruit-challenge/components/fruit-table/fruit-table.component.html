@@ -1,12 +1,31 @@
 <div class="container">
     <div class="row">
+        <div class="col-6">
+            <mat-form-field class="table-input">
+                <mat-label>Search Fruit</mat-label>
+                <input matInput (input)="onFilterChange($event)">
+            </mat-form-field>
+        </div>
+        <div class="col-6">
+            <mat-form-field class="table-input">
+                <mat-label>Sort By</mat-label>
+                <mat-select (selectionChange)="onSortChange($event.value)">
+                    <mat-option value="NAME_ASCEND">Name Ascending</mat-option>
+                    <mat-option value="NAME_DESCEND">Name Descending</mat-option>
+                    <mat-option value="CARB_ASCEND">Carbohydrates Ascending</mat-option>
+                    <mat-option value="CARB_DESCEND">Carbohydrates Descending</mat-option>
+                </mat-select>
+            </mat-form-field>
+        </div>
+    </div>
+    <div class="row">
         <div class="col-12">
             <mat-card appearance="outlined">
                 <mat-card-header>
                     <mat-card-title>Grassland Ventures Fruit Database:</mat-card-title>
                 </mat-card-header>
                 <mat-card-content>
-                    <table class="mat-table" mat-table [dataSource]="viewModel.fruitData$">
+                    <table class="mat-table" mat-table [dataSource]="viewModel.filteredFruit$">
                         <mat-text-column name="name"></mat-text-column>
                         <mat-text-column name="id"></mat-text-column>
                         <mat-text-column name="genus"></mat-text-column>

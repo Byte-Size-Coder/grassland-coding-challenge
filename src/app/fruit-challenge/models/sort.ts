@@ -1,0 +1,7 @@
+
+export enum SortOption {
+    NAME_ASCEND = 'NAME_ASCEND',
+    NAME_DESCEND = 'NAME_DESCEND',
+    CARB_ASCEND = 'CARB_ASCEND',
+    CARB_DESEND = 'CARB_DESCEND'
+}
