@@ -9,12 +9,14 @@ import {MatProgressSpinnerModule} from '@angular/material/progress-spinner';
 import {MatIconModule} from '@angular/material/icon';
 import {MatToolbarModule} from '@angular/material/toolbar';
 import {MatButtonModule} from '@angular/material/button';
+import {MatChipsModule} from '@angular/material/chips';
 import {RouterModule} from '@angular/router';
 import {MatMenuModule} from '@angular/material/menu';
 import {AppRoutingModule} from './app-routing.module';
 import {HashLocationStrategy, LocationStrategy} from '@angular/common';
 import {MessagingComponent} from './messaging-challenge/components/messaging/messaging.component';
 import {MatCardModule} from '@angular/material/card';
+import { FruitDetailDialogComponent } from './fruit-challenge/components/fruit-detail-dialog/fruit-detail-dialog.component';
 
 @NgModule({
   imports: [
@@ -31,11 +33,13 @@ import {MatCardModule} from '@angular/material/card';
     MatButtonModule,
     RouterModule,
     MatMenuModule,
-    MatCardModule
+    MatCardModule,
+    MatChipsModule
   ],
   declarations: [
     AppComponent,
-    MessagingComponent
+    MessagingComponent,
+    FruitDetailDialogComponent
   ],
   providers: [
     {

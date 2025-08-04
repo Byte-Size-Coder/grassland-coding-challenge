@@ -1,0 +1,71 @@
+
+
+.dialog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #3f51b5;
+  color: white;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.16);
+  h2 {
+    margin: 0;
+    font-weight: 700;
+    font-size: 1.6rem;
+    text-transform: uppercase;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.3);
+  }
+}
+
+.dialog-background-header-success {
+    background: #31bf5d;
+}
+
+.dialog-bold-text {
+  font-weight: bold;
+  color: #363636;
+}
+
+.dialog-content {
+  background: #f9f9f9;
+  padding: 1.5rem;
+  border-radius: 0 0 8px 8px;
+
+  section {
+    margin-bottom: 1.5rem;
+
+    h3 {
+      border-bottom: 2px solid #363636;
+      padding-bottom: 0.3rem;
+      margin-bottom: 0.8rem;
+      font-weight: 600;
+      color: #363636;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      li {
+        padding: 0.25rem 0;
+        font-size: 1rem;
+        strong {
+          width: 110px;
+          display: inline-block;
+          color: #363636;
+        }
+      }
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      td {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+      }
+      tr:not(:last-child) td {
+        border-bottom: 1px solid #757474;
+      }
+    }
+  }
+}
