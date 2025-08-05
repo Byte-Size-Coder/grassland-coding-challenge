@@ -1,0 +1,30 @@
+<div class="dialog-header" [ngClass]="{'dialog-background-header-success': fruit.nutritions.calories <= 50 && fruit.nutritions.sugar >= 8}">
+  <h2>{{ fruit.name }}</h2>
+  <button mat-icon-button aria-label="Close dialog" (click)="close()">
+    <mat-icon>close</mat-icon>
+  </button>
+</div>
+
+<div class="dialog-content">
+  <section class="basic-info">
+    <h3>Basic Info</h3>
+    <ul>
+      <li><strong>ID:</strong> {{ fruit.id }}</li>
+      <li><strong>Genus:</strong> {{ fruit.genus }}</li>
+      <li><strong>Name:</strong> {{ fruit.name }}</li>
+      <li><strong>Family:</strong> {{ fruit.family }}</li>
+      <li><strong>Order:</strong> {{ fruit.order }}</li>
+    </ul>
+  </section>
+
+  <section class="nutrition-info">
+    <h3>Nutrition Facts</h3>
+    <table>
+      <tr><td><mat-chip style="background-color: #FFB74D;">Carbohydrates</mat-chip></td><td>{{ fruit.nutritions.carbohydrates }}g</td></tr>
+      <tr><td><mat-chip style="background-color: #81C784;">Protein</mat-chip></td><td>{{ fruit.nutritions.protein }}g</td></tr>
+      <tr><td><mat-chip style="background-color: #4FC3F7;">Fat</mat-chip></td><td>{{ fruit.nutritions.fat }}g</td></tr>
+      <tr><td><mat-chip style="background-color: #E57373;"> Calories</mat-chip></td><td [ngClass]="{'dialog-bold-text': fruit.nutritions.calories <= 50}">{{ fruit.nutritions.calories }}g</td></tr>
+      <tr><td><mat-chip style="background-color: #BA68C8;">Sugar</mat-chip></td><td>{{ fruit.nutritions.sugar }}g</td></tr>
+    </table>
+  </section>
+</div>

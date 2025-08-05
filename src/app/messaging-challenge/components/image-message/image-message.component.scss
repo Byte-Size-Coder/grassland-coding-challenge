@@ -1,0 +1,35 @@
+.image-message-container {
+  display: flex;
+  align-items: flex-end;
+  margin: 8px;
+
+  &.from-anna {
+    flex-direction: row-reverse;
+    .profile-pic{
+        margin-left: 8px;
+    }
+  }
+
+  &.from-others {
+    flex-direction: row;
+    .profile-pic{
+        margin-right: 8px;
+    }
+  }
+}
+
+.profile-pic {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.chat-image {
+  flex: 1 1 0;
+  width: 100%;
+  height: auto;   
+  object-fit: contain;
+  box-sizing: border-box;
+  max-width: 300px;  
+}

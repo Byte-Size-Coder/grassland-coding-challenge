@@ -1,5 +1,14 @@
 <div class="container">
   <div class="fake-phone">
-    <!-- TODO - your code here -->
+    <div *ngFor="let messageObject of messages">
+      <app-text-message
+        *ngIf="isTextMessage(messageObject)"
+        [message]="messageObject">
+      </app-text-message>
+      <app-image-message
+        *ngIf="isImageMessage(messageObject)"
+        [message]="messageObject">
+      </app-image-message>
+    </div>
   </div>
 </div>

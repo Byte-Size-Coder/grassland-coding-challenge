@@ -1,0 +1,10 @@
+<div
+  class="image-message-container"
+  [ngClass]="{
+    'from-anna': message.from === 'Anna',
+    'from-others': message.from !== 'Anna'
+  }"
+>
+  <img class="profile-pic" [src]="message.profilePictureUrl" alt="message.from" />
+  <img class="chat-image" [src]="message.content" alt="message.content" />
+</div>
