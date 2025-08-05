@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { Message } from '../../models/message';
 import { MessagingService } from '../../services/messaging.service';
+import { TextMessage } from '../../models/text-message';
 
 
 @Component({
@@ -14,6 +15,10 @@ export class MessagingComponent {
 
   constructor(private messagingService: MessagingService) {
     this.messagingService.messages$.subscribe(msgs => this.messages = msgs);
+  }
+
+   isTextMessage(message: any): boolean {
+    return message instanceof TextMessage;
   }
 
 }
