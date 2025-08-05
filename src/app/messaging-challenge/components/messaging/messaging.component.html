@@ -5,6 +5,10 @@
         *ngIf="isTextMessage(messageObject)"
         [message]="messageObject">
       </app-text-message>
+      <app-image-message
+        *ngIf="isImageMessage(messageObject)"
+        [message]="messageObject">
+      </app-image-message>
     </div>
   </div>
 </div>
