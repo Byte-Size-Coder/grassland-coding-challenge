@@ -8,5 +8,5 @@ import { TextMessage } from '../../models/text-message';
   styleUrls: ['./text-message.component.scss']
 })
 export class TextMessageComponent extends BaseMessageComponent  {
-    override message!: TextMessage;
+  override message!: TextMessage;
 }

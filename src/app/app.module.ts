@@ -18,6 +18,7 @@ import {MessagingComponent} from './messaging-challenge/components/messaging/mes
 import {MatCardModule} from '@angular/material/card';
 import { FruitDetailDialogComponent } from './fruit-challenge/components/fruit-detail-dialog/fruit-detail-dialog.component';
 import { TextMessageComponent } from './messaging-challenge/components/text-message/text-message.component';
+import { ImageMessageComponent } from './messaging-challenge/components/image-message/image-message.component';
 
 @NgModule({
   imports: [
@@ -41,7 +42,8 @@ import { TextMessageComponent } from './messaging-challenge/components/text-mess
     AppComponent,
     MessagingComponent,
     FruitDetailDialogComponent,
-    TextMessageComponent
+    TextMessageComponent,
+    ImageMessageComponent
   ],
   providers: [
     {
