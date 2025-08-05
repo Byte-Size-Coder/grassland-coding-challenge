@@ -1,7 +1,7 @@
 <div class="container">
   <div class="fake-phone">
     <div *ngFor="let messageObject of messages">
-      {{ messageObject | json }}
+      <app-text-message [message]="messageObject"></app-text-message>
     </div>
   </div>
 </div>

@@ -17,6 +17,7 @@ import {HashLocationStrategy, LocationStrategy} from '@angular/common';
 import {MessagingComponent} from './messaging-challenge/components/messaging/messaging.component';
 import {MatCardModule} from '@angular/material/card';
 import { FruitDetailDialogComponent } from './fruit-challenge/components/fruit-detail-dialog/fruit-detail-dialog.component';
+import { TextMessageComponent } from './messaging-challenge/components/text-message/text-message.component';
 
 @NgModule({
   imports: [
@@ -39,7 +40,8 @@ import { FruitDetailDialogComponent } from './fruit-challenge/components/fruit-d
   declarations: [
     AppComponent,
     MessagingComponent,
-    FruitDetailDialogComponent
+    FruitDetailDialogComponent,
+    TextMessageComponent
   ],
   providers: [
     {

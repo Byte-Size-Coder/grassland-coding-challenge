@@ -1,0 +1,44 @@
+.text-message-container {
+  display: flex;
+  align-items: flex-end;
+  margin: 8px;
+  padding: 4px;
+
+  .profile-pic {
+    margin: 0 8px;
+  }
+
+  &.from-anna {
+    flex-direction: row-reverse;
+    .chat-bubble {
+      background: #4267B2;
+    }
+  }
+
+  &.from-others {
+    flex-direction: row;
+    .chat-bubble {
+      background: #8D8E91;
+    }
+  }
+}
+
+.profile-pic {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.chat-bubble {
+  padding: 4px;
+  border-radius: 8px;
+  font-size: 16px;
+  text-align: left;
+  word-break: break-word;
+  display: inline-block;
+  max-width: 100%;      
+  box-sizing: border-box;
+  white-space: pre-line;
+  color: #ECECEC;
+}
